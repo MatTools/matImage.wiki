@@ -1,6 +1,8 @@
-The imShapes module provides functions for generating binary images representing geometric 2D / 3D shapes (disks, squares, balls, ellipsoids, cylinders...). It requires the [matGeom](http://github.com/dlegland/matGeom) library, as well as the [[imFilters]] module. Its typical usage is to validate functions written in the [[imMeasures]] module.
+The **imShapes** module provides functions for generating binary images representing geometric 2D / 3D shapes (disks, squares, balls, ellipsoids, cylinders...). It requires the [matGeom](http://github.com/dlegland/matGeom) library, as well as the [[imFilters]] module.
+
+Its typical usage is to test and validate functions written in the [[imMeasures]], [[imMinkowski]] or [[imGeodesics]] modules.
   
-### Shapes 2D
+#### Shapes 2D
     discretePoints        - discretize a set of points
     discreteDisc          - Discretize a disc
     discreteEllipse       - Discretize a planar ellipse
@@ -16,7 +18,7 @@ The imShapes module provides functions for generating binary images representing
     discreteTrefoil       - Discretize a trefoil curve
     discreteCurve         - Discretize a planar curve
  
-### Shapes 3D
+#### Shapes 3D
     discreteBall          - Discretize a 3D Ball
     discreteHalfBall      - discretize a 3D half-ball
     discreteEllipsoid     - discretize a 3D ellipsoid
@@ -27,7 +29,7 @@ The imShapes module provides functions for generating binary images representing
     discreteCapsule3d     - Create binary image of a 3D capsule
     discreteReuleauxRevol - Discretize the revolution of a Reuleaux triangle
  
-### Tessellations
+#### Tessellations
     imvoronoi2d           - Generate a 2D voronoi image from a set of points
     imvoronoi3d           - generate a 3D voronoi image from a set of points
     dilatedVoronoi        - Simulate a 'thick' voronoi tesselation
