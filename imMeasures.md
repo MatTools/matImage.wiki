@@ -2,20 +2,20 @@ The **imMeaures** module provides several functions for measurements on digital 
 
 Some geometrical measures are provided as well, for description of particles in binary or in label images.
  
-### Image exploration
+#### Image exploration
     imHistogram                - Histogram of 2D/3D grayscale or color images
     imHistogramDialog          - Open a dialog to setup image histogram display options
     imColorHistogram           - Plot 3D histogram of a color image
     imLineProfile              - Evaluate image value along a line segment
     imEvaluate                 - Evaluate image value at given position(s)
  
-### Entropy and mutual information
+#### Entropy and mutual information
     imJointHistogram           - Compute joint histogram of two images
     imEntropy                  - Compute entropy of an image
     imJointEntropy             - Joint entropy between two images
     imMutualInformation        - Mutual information between two images
  
-### Regions / particle analysis
+#### Regions / particle analysis
     imCentroid                 - Centroid of regions in a label image
     imBoundingBox              - Bounding box of a binary or label image
     imInertiaEllipse           - Inertia ellipse of a binary or label image
@@ -29,13 +29,13 @@ Some geometrical measures are provided as well, for description of particles in 
     imConvexity                - Convexity of particles in label image
     imRegionFun                - Apply a function to each region of a label image
  
-### Particle moments
+#### Particle moments
     imMoment                   - Compute simple moment(s) of an image
     imCMoment                  - Compute centered moment of an image
     imCSMoment                 - Compute centered and scaled moment of an image
     imHuInvariants             - Compute Hu's invariant for an image
  
-### Geometrical measures from binary images
+#### Geometrical measures from binary images
     perimeter                  - estimate perimeter of a structure
     epc                        - compute Euler-Poincare Characteristic (EPC) of a structure.
     tpl                        - compute total projection length
@@ -43,7 +43,7 @@ Some geometrical measures are provided as well, for description of particles in 
     specificIntMeanCurv        - Ohser's Integral of Mean Curvature
     specificIntMeanCurvDetails - Ohser's Integral of Mean Curvature with details
  
-### General information on images
+#### General information on images
     imSize                     - Compute the size of an image in [x y z] order
     is3DImage                  - Check if an image is 3D
     isColorImage               - Check if an image is a color image
@@ -51,7 +51,7 @@ Some geometrical measures are provided as well, for description of particles in 
     imGrayscaleExtent          - Grayscale extent of an image
     imFindLabels               - Find unique labels in a label image
  
-### Descriptive statistics on pixel values
+#### Descriptive statistics on pixel values
     imSum                      - Sum of a grayscale image, or sum of each color component
     imMean                     - Mean of a grayscale image, or mean of each color component
     imStd                      - Standard deviation of pixel values
@@ -62,8 +62,10 @@ Some geometrical measures are provided as well, for description of particles in 
     imQuantile                 - Computes value that threshold a given proportion of pixels
     imMode                     - Mode of pixel values in an image
  
-### Extract geometric primitives
+#### Extract geometric primitives
     imFind                     - Return coordinates of non-zero pixels in an image
     imRAG                      - Region adjacency graph of a labeled image
     imContours                 - Extract polygonal contours of a binary image
     imBinaryToGraph            - Transform a binary image into a graph structure
+
+See also the [[imGeodesics]] and [[imMinkowski]] modules.
