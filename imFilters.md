@@ -1,6 +1,6 @@
 The **imFilters** packages contains various functions for filtering and transforming images. Functions may operate on grayscale, color, label images, and on 2D or 3D images.
  
-### Image enhancement, noise removal
+#### Image enhancement, noise removal
     imAdjustDynamic          - Rescale gray levels of image to get better dynamic
     imMeanFilter             - Compute mean value in the neighboorhood of each pixel
     imMedianFilter           - Compute median value in the neighboorhood of each pixel
@@ -8,7 +8,7 @@ The **imFilters** packages contains various functions for filtering and transfor
     imDirectionalFilter      - Apply and combine several directional filters
     imNormalizeBackground    - Normalize image by removing background estimate
  
-### Gradient and Laplacian filters
+#### Edge detection filters (Gradient, Laplacian...)
     imGradient               - Compute gradient magnitude in a grayscale image
     imLaplacian              - Discrete Laplacian of an image
     imHessian                - Compute coefficients of Hessian matrix for each pixel
@@ -18,14 +18,14 @@ The **imFilters** packages contains various functions for filtering and transfor
     imRobinsonFilter         - Extract image edges using Robinson directional filters
     imKirschFilter           - Extract image edges using Kirsch directional filters
  
-### Morphological filters
+#### Morphological filters
     imMorphoGradient         - Morphological gradient of an image
     imMorphoLaplacian        - Morphological laplacian of an image
     imrecerode               - Perform a morphological reconstruction by erosion
     imHConcave               - H-concave transformation of an image
     imHConvex                - H-convex transformation of an image
  
-### Geometric filters
+#### Geometric filters
     imFlip                   - Flip an image along one of its dimensions
     imRotate90               - Rotate a 3D image by 90 degrees around one image axis
     imAddBorder              - Add a border around a 2D or 3D image
@@ -33,12 +33,12 @@ The **imFilters** packages contains various functions for filtering and transfor
     subsample                - Subsample an array by applying operation on blocs
     subsamplergb             - Return a sub-sampled version of an rgb image.
  
-### Segmentation
+#### Segmentation
     imOtsuThreshold          - Threshold an image using Otsu method
     imImposedWatershed       - Compute watershed after imposition of extended minima
     imCannyEdgeDetector      - Edge detection using Canny-Deriche method
  
-### Color and gray-scale conversions
+#### Color and gray-scale conversions
     imOverlay                - Add colored markers to an image (2D or 3D, grayscale or color)
     imSplitChannels          - Split the 3 channels of a 2D or 3D image
     imMergeChannels          - Merge 3 channels to create a 2D or 3D color image
@@ -47,7 +47,7 @@ The **imFilters** packages contains various functions for filtering and transfor
     imGetHue                 - Extract hue of a color image, using rgb2hsv.
     imGray12ToGray8          - Convert a 12 bits gray scale image to 8 bits gray scale
  
-### Filters for binary images
+#### Filters for binary images
     imBoundary               - Compute the boundary image of a binary image
     imFillHoles              - Fill holes in a binary image
     imDistanceMap            - Compute chamfer distance using scanning algorithm
@@ -59,7 +59,7 @@ The **imFilters** packages contains various functions for filtering and transfor
     imDistance               - Distance map computed from a set of points
     imDistance3d             - Create distance image from a set of 3D points
  
-### Filters for binary/label images
+#### Filters for binary/label images
     label2rgb3d              - Convert a 3D label image to a 3D RGB image
     imKillBorders            - Remove regions on the border of an image
     imAreaOpening            - Remove all regions smaller than a given area
@@ -71,7 +71,7 @@ The **imFilters** packages contains various functions for filtering and transfor
     imBoundaryIndices        - Find indices of boundary between 2 cells
     imLabelEdges             - Label edges between adjacent regions of labeled image.
  
-### Utilities and drawing
+#### Utilities and drawing
     imCreate                 - Create a new image with given the size and type
     imCheckerBoard           - Create a checkerboard image from 2 images
     imCheckerboardLabels     - Create a checkerboard label image
@@ -81,7 +81,7 @@ The **imFilters** packages contains various functions for filtering and transfor
     imDrawText               - Draw some text in an image
     imTpsWarp                - Warp an image using Thin-Plate Splines transform
  
-### Indexed images
+#### Indexed images
     imLUT                    - Apply a look-up table (LUT) to a gray-scale image.
     grayFilter               - Compute configuration map of a binary image
     grayHist                 - Compute frequencies of configurations in binary images
@@ -90,7 +90,7 @@ The **imFilters** packages contains various functions for filtering and transfor
     createTile3d             - Create a 3D binary tile (2x2x2) from its index
     tileIndex3d              - Return the index of a 2x2x2 binary tile
  
-### Kernels and structuring elements
+#### Kernels and structuring elements
     ball                     - Generate a ball in a matrix in 2 or 3 dimensions
     gaussianKernel3d         - Create a 3D Gaussian kernel for image filtering
     orientedGaussianKernel   - Oriented Gaussian kernel for directional filtering
