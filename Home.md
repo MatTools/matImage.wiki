@@ -12,7 +12,8 @@ The library is organised into several modules.
 * **[[imShapes]]**        - Generation of images representing geometric shapes
 * **[[imStacks]]**        - Functions for manipulation and display of 3D images
 * **[[imMinkowski]]**     - Geometric measures (Surface area, Perimeter...) in 2D or 3D
-* **[[imGeodesics]]**     - Propagation of geodesic distances in images
+* **[[imGeodesics]]**     - Geodesic distance transform for 2D/3D binary images
+* **[[imGranulometry]]**  - Computation of gray-level granulometry curves with mathematical morphology
 * **[[util]]**            - General purpose functions
 A comprehensive help is provided in each module directory.
 
