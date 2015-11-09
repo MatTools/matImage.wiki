@@ -1,13 +1,13 @@
 Provides functions to compute granulometry curves on grayscale images
 using mathematical morphology operations.
 
-### Files
+#### Files
     granuloMeanSize   - Compute geometric mean of granulometric curve
     imGranulo         - Compute granulometry curve of a given image
     imGranuloByRegion - Granulometry curve for each region of label image
 
 
-### References
+#### References
 
 * Soille P, 2003, "Morphological Image Analysis", Springer.
 * Devaux MF and Legland D, 2014, "Grey level granulometry for
