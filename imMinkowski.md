@@ -90,15 +90,13 @@ Examples
 ##  References
 If you use this package, please be kind to cite following reference:
 
-    "Computation of Minkowski measures on 2D and 3D binary images". 
-    David Legland, Kien Kieu and Marie-Francoise Devaux (2007)
-    Image Analysis and Stereology, Vol 26(2), June 2007
-    web: http://www.ias-iss.org/ojs/IAS/article/view/811
+* **David Legland, Kiên Kiêu and Marie-Françoise Devaux (2007)**. 
+Computation of Minkowski measures on 2D and 3D binary images.
+_Image Analysis and Stereology_, Vol 26(2), June 2007
+web: http://www.ias-iss.org/ojs/IAS/article/view/811
   
 Following reference can also be of interest:
 
-    "Statistical Analysis of Microstructures in Material Sciences"
-    Joachim Ohser and Frank Muecklich (2000)
-    John Wiley and Sons
+* **Joachim Ohser and Frank Muecklich (2000)** _Statistical Analysis of Microstructures in Material Sciences_, John Wiley and Sons.
 
 See also the [[imMeasures]] and the [[imGeodesics]] modules, for complementary descriptive functions.
