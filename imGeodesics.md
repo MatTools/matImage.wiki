@@ -7,7 +7,8 @@ It is also possible to compute morphological parameters, such as the geodesic le
     
 Some functions are defined for 2D and 3D images. Some other exist in two different forms. The computation of geodesic path is not implemented for 3D images. 
  
- 
+### Function list
+
 ####  Distance propagation
     imChamferDistance     - Compute chamfer distance using scanning algorithm
     imChamferDistance3d   - Compute chamfer distance in 3D images
@@ -26,4 +27,16 @@ Some functions are defined for 2D and 3D images. Some other exist in two differe
 #### Validation
     chamferDistanceError  - Compute relative error of chamfer distance with euclidean
  
- See also the [[imMeasures]] and the [[imMinkowski]] modules, for complementary image analysis functions.
+### References
+
+If you find this package useful, please make a citation to the paper it was developed for: 
+* **Legland, D. and Beaugrand, J. (2013)**. 
+Automated clustering of  lignocellulosic fibres based on morphometric features and using
+clustering of variables. *Industrial Crops and Products*, 45, 253-261.
+URL: http://dx.doi.org/10.1016/j.indcrop.2012.12.021 
+ 
+Another reference of interest:
+* **Lantuéjoul, C. and Beucher, S. (1981)**.
+On the use of geodesic metric in image analysis. *J. Miscrosc.*, 121, 39-40 
+
+See also the [[imMeasures]] and the [[imMinkowski]] modules, for complementary image analysis functions.
