@@ -4,12 +4,12 @@ using mathematical morphology operations.
 ### Files
 
 #### Computation of granulometry curves
-   imGranulo         - Compute granulometry curve of a given image
-   imGranuloByRegion - Granulometry curve for each region of label image
-   imOrientedGranulo - Gray level granulometry mean size for various orientations
+    imGranulo         - Compute granulometry curve of a given image
+    imGranuloByRegion - Granulometry curve for each region of label image
+    imOrientedGranulo - Gray level granulometry mean size for various orientations
 
 #### Analysis of granulometry curves
-   granuloMeanSize   - Compute geometric mean of granulometric curve
+    granuloMeanSize   - Compute geometric mean of granulometric curve
 
 ### References
 
