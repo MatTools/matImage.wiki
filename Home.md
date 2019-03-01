@@ -24,4 +24,4 @@ A comprehensive help is provided in each module directory.
 ## Dependencies
 
 Some functions need the **[MatGeom](http://github.com/dlegland/matGeom)** library, also available on GitHub
-(http://github.com/dlegland/matGeom)
+(http://github.com/mattools/matGeom)
