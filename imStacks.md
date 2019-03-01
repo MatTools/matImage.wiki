@@ -1,4 +1,4 @@
-The **imStacks** module allows manipulation and display of 3D images. Most functions works for grayscale and color image. In particular, the `Slicer` function creates a 3D interactive slicer for 3D images.
+The **imStacks** module allows manipulation and display of 3D images. Most functions works for grayscale and color image. In particular, the **[[Slicer]]** function creates a 3D interactive slicer for 3D images.
  
 ####  Interactive Display
     Slicer         - GUI for exploration of 3D images, using Object Oriented Programming
