@@ -1,9 +1,6 @@
 ### [[Home]]
-
 ### [[imFilters]]
-
 ### [[imMeasures]]
-
 ### [[imStacks]]
 
 ### [[imMinkowski]]
